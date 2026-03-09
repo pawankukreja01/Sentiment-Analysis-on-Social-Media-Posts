@@ -1,0 +1,18 @@
+cd "/Users/pawankukreja/Desktop/Dissertation/Sentiment-Analysis-on-Social-Media-Posts"
+cat > .gitignore <<'EOF'
+__pycache__/
+*.pyc
+.DS_Store
+
+.venv/
+results/
+data/
+.cache/
+*.bin
+*.pt
+*.pth
+*.safetensors
+
+.vscode/
+.ipynb_checkpoints/
+EOF
